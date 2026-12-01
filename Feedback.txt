@@ -1,0 +1,5 @@
+General feedback on Orals 1
+
+Many slides were too busy, with excessive text, small fonts, and more information than the audience could absorb. Please revisit the presentation workshop from class and apply those principles to your final presentation.
+
+For most teams, the engineering rigor and depth of analysis fell short of expectations. Much of the technical information consisted of product specifications, while deeper analysis, the whys and hows, was often missing. Reporting dimensions, speed, torque, or power is only a starting point. Explain how performance follows from the design, why particular engineering choices were made, and how your calculations and measurements support your conclusions. Cost analysis also needs more attention. Engineering rigor is a critical part of the final presentation evaluation.

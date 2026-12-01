@@ -1,0 +1,17 @@
+Concise presentation and defense of what was learned,
+improved, implemented, and validated.
+
+Final oral presentation format
+
+Prepare 12 main slides total: six slides for each product, with the first slide for each product serving as its title slide.
+Each team member should present one slide and be prepared to discuss either product.
+Each team will have five minutes to present. There will be no Q&A.
+Immediately before the presentation, a coin toss will determine which product your team presents. Prepare and rehearse both presentations equally; you will present only the product selected by the coin toss.
+Appendices are part of the presentation evaluation (submited on Dec 2). They do not need to be included in the final report.
+The presentation evaluation rubric will be announced by the end of this week.
+
+Deepen the engineering analysis. Move beyond describing the product and listing specifications. Show your reasoning, calculations, assumptions, and supporting evidence. Explain the relationships between design choices, performance, and limitations. Be prepared to defend your conclusions.
+·        Justify design improvements with rigorous engineering. Support proposed changes with simulations, quantitative analysis, and experiments. Compare the original and improved designs using measurable performance criteria, and evaluate costs, trade-offs, and limitations. Clearly distinguish predicted improvements from experimentally verified results.
+
+Simplify your slides. Follow the guidance from the class presentation workshop. Use readable figures, clear labels, and concise text. With only five minutes, choose the information that best demonstrates your engineering work.
+Develop the cost analysis. Explain what drives the cost and how you arrived at your estimates. Address relevant components, materials, and manufacturing or assembly considerations. Make your assumptions and sources clear.
